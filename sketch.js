@@ -22,7 +22,8 @@ void main() {
 
     gl_Position = posVec4;
     vPos = vec2((gl_Position.x + 1.f) / 2.f * uResolution.x, (gl_Position.y + 1.f) / 2.f * uResolution.y);
-}`;
+}
+`;
 
 const waveFrag = `#version 300 es
 
@@ -100,10 +101,9 @@ void main() {
     fragColor = vec4(col, 1.f);
 }`;
 
-async function setup() {
-  waveShader = await shader(vert, waveFrag);
-  asciiShader = await loadShader(vert, asciiFrag);
-
+function setup() {
+  waveShader = createShader(vert, waveFrag);
+  asciiShader = createShader(vert, asciiFrag);
   pixelDensity(1);
   texture = createCanvas(windowWidth, windowHeight, WEBGL);
   buffer = createGraphics(width, height, WEBGL);
