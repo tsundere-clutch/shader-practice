@@ -1,0 +1,31 @@
+html,
+body {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+h1 {
+  color: brown;
+}
+
+#container {
+  position: relative;
+  height: 100vh;
+}
+
+.title {
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+  position: absolute;
+  text-align: center;
+  font-size: 10dvh;
+  top: 50%;
+  transform: translateY(-50%);
+}
