@@ -34,9 +34,13 @@ void main() {
     if (gray > 0.4f)
         n = 15255086; // o 
     if (gray > 0.5f)
+        n = 13121101; // &
+    if (gray > 0.6f)
         n = 15252014; // 8
-    if (gray > 0.9f)
+    if (gray > 0.7f)
         n = 13195790; // @
+    if (gray > 0.8f)
+        n = 11512810; // #
 
     vec2 p = mod(pix / 8.0f, 2.0f) - vec2(1.0f);
     col *= character(n, p);

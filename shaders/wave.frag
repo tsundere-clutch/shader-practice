@@ -12,6 +12,7 @@ layout (location = 0) out vec4 fragColor;
 
 void main() {
     vec2 uv = (gl_FragCoord.xy - uResolution * 0.7f) / max(uResolution.x, uResolution.y) * 3.0f;
+    // vec2 uv = (gl_FragCoord.xy * 2.0f - uResolution.xy) / uResolution.y;
 
     float amplitude = 0.5f;
     float frequency = 1.f;
